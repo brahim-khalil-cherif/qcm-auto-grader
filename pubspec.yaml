@@ -1,0 +1,25 @@
+name: qcm_app
+description: Préparation d'examens QCM et correction automatique.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  image_picker: ^1.1.2
+  file_picker: ^13.4.1
+  pdf: ^3.11.1
+  printing: ^5.13.2
+  barcode: ^2.2.8
+  google_mlkit_barcode_scanning: ^1.0.3
+  google_mlkit_text_recognition: ^1.0.3
+  image: ^4.13.1
+  google_fonts: ^9.0.0
+
+flutter:
+  uses-material-design: true
